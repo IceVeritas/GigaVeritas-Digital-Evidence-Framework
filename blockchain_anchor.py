@@ -2,10 +2,18 @@
 # -*- coding: utf-8 -*-
 """
 GigaVeritas Digital Evidence Framework - Blockchain Anchor (OpenTimestamps)
-Project: GigaVeritas-Digital-Evidence-Framework | Brand: IceVeritas
-Author: Atanas Bozhidarov Atanasov
+Project: GigaVeritas-Digital-Evidence-Framework | IceVeritas
+Author: Atanas Atanasov
 Version: 1.1.0
+Marco técnico:
+OpenTimestamps Protocol - Cryptographic Timestamping.
+Bitcoin Blockchain - Public timestamp anchoring.
 
+Compatibilidad : Python 3.9+ (biblioteca estándar; Windows / Linux)
+
+Descripción:
+Realiza el anclaje criptográfico de una raíz Merkle (SHA-256) mediante
+el protocolo OpenTimestamps y calendarios públicos distribuidos.
 Ancla criptográficamente la raíz de Merkle (SHA-256) en calendarios públicos de
 OpenTimestamps sin dependencias externas (solo librería estándar de Python).
 Subcomandos:
